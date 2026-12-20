@@ -1,29 +1,38 @@
-<h1 align="center">Hey, I'm Maxim</h1>
-<h3 align="center">UI/UX Designer • Fullstack Android • Tech Enthusiast</h3>
 
----
+# Hi, I'm Maxim Podolskiy
 
-# Tech & Tools
+**Software Developer | Applied AI & LLM Systems**
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin,python,java,js,bash,androidstudio,firebase,googlecloud,gradle,firebase,postgres,mysql,nginx,git,github,postman,idea,vscode,githubactions,html,clion,rider,webstorm,ktor,figma,cpp,c,arduino,windows,sketchup" />
-</p>
+I'm a software developer and university student interested in local AI inference, agentic systems, developer tools, and full-stack applications.
 
+I enjoy turning ambitious ideas into working software and experimenting with emerging technologies.
 
----
+### Featured projects
 
+| Project | Description |
+|---|---|
+| [Cyber Garden](https://github.com/Maxuttta/hackgarden2026) | AI-assisted code security analysis and visual automation workflows |
+| [Java Blueprints](https://github.com/Maxuttta/hack2026) | AST-based Java analysis, visual code editing, and behavioral verification |
+| [KLearn](https://github.com/Maxuttta/KLearn) | Interactive Android platform for learning Kotlin |
 
-# About Me
+### Technical interests
 
-- 👨‍💻 Software Engineer building reliable and scalable systems  
-- 🧠 Focused on backend, architecture, and mobile development  
-- 🎯 Clean code, clear structure, real-world impact  
-- 📚 Always learning system design and modern tooling  
-- 🌍 Rostov-on-Don, Russia 🇷🇺
+- Local LLM inference and optimization
+- AI agents and developer tools
+- Software architecture and distributed systems
+- Full-stack and Android development
 
----
+### Technology stack
 
+![Stack](https://skillicons.dev/icons?i=python,kotlin,java,ts,react,nodejs,postgres,firebase,git)
 
-<p align="center">
-  <i>Clean code. Thoughtful systems.</i>
-</p>
+### Background
+
+- Programming instructor at IT-Cube
+- Multiple hackathon winner
+- Bachelor's degree in progress — expected 2028
+- Open to international internships and relocation
+
+### Contact
+
+[Email](mailto:maxim@podolsky.tech)
