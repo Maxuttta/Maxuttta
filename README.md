@@ -13,7 +13,6 @@ I enjoy turning ambitious ideas into working software and experimenting with eme
 |---|---|
 | [Cyber Garden](https://github.com/Maxuttta/hackgarden2026) | AI-assisted code security analysis and visual automation workflows |
 | [Java Blueprints](https://github.com/Maxuttta/hack2026) | AST-based Java analysis, visual code editing, and behavioral verification |
-| [KLearn](https://github.com/Maxuttta/KLearn) | Interactive Android platform for learning Kotlin |
 
 ### Technical interests
 
