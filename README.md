@@ -33,6 +33,3 @@ I enjoy turning ambitious ideas into working software and experimenting with eme
 - Bachelor's degree in progress — expected 2028
 - Open to international internships and relocation
 
-### Contact
-
-[Email](mailto:maxim@podolsky.tech)
