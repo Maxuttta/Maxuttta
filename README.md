@@ -139,4 +139,4 @@ I turn ambitious ideas into working software, explore emerging technologies, and
 
 ## Contact
 
-[Email](mailto:maxim@podolsky.tech) · [GitHub](https://github.com/Maxuttta)
+maximpodolskyj@gmail.com
